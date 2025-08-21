@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>التحضير الاسبوعي</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+
+    <div class="toolbar">
+      <button onclick="window.print()">طباعة</button>
+    </div>
+
+    <div class="header">
+      <div class="title">التحضير الاسبوعي لمدارس ابن رشد</div>
+      <div id="selectionSummary" class="selection-summary">
+        لم يتم اختيار مرحلة/صف بعد.
+      </div>
+    </div>
+
+    <!-- خانات المراحل -->
+    <div class="stage-picker">
+      <!-- المرحلة الابتدائية -->
+      <div class="stage-box" data-stage="المرحلة الابتدائية">
+        <button class="stage-btn" type="button">المرحلة الابتدائية</button>
+        <div class="stage-menu">
+          <details>
+            <summary>الصف الرابع</summary>
+            <div class="class-list">
+              <button type="button" class="class-btn" data-grade="رابع" data-class="أ" onclick="window.location.href='index.html'">رابع أ</button>
+              <button type="button" class="class-btn" data-grade="رابع" data-class="ب" onclick="window.location.href='grade1.html'">رابع ب</button>
+
+              <button type="button" class="class-btn" data-grade="رابع" data-class="ج" onclick="window.location.href='grade2.html'">رابع ج</button>
+              <button type="button" class="class-btn" data-grade="رابع" data-class="د" onclick="window.location.href='grade4A.html'">رابع د</button>
+            </div>
+          </details>
+          <details>
+            <summary>الصف الخامس</summary>
+            <div class="class-list">
+              <button type="button" class="class-btn" data-grade="خامس" data-class="أ" onclick="window.location.href='grade4A.html'">خامس أ</button>
+              <button type="button" class="class-btn" data-grade="خامس" data-class="ب" onclick="window.location.href='grade4A.html'">خامس ب</button>
+              <button type="button" class="class-btn" data-grade="خامس" data-class="ج" onclick="window.location.href='grade4A.html'">خامس ج</button>
+              <button type="button" class="class-btn" data-grade="خامس" data-class="د" onclick="window.location.href='grade4A.html'">خامس د</button>
+            </div>
+          </details>
+          <details>
+            <summary>الصف السادس</summary>
+            <div class="class-list">
+              <button type="button" class="class-btn" data-grade="سادس" data-class="أ" onclick="window.location.href='grade4A.html'">سادس أ</button>
+              <button type="button" class="class-btn" data-grade="سادس" data-class="ب" onclick="window.location.href='grade4A.html'">سادس ب</button>
+              <button type="button" class="class-btn" data-grade="سادس" data-class="ج" onclick="window.location.href='grade4A.html'">سادس ج</button>
+              <button type="button" class="class-btn" data-grade="سادس" data-class="د" onclick="window.location.href='grade4A.html'">سادس د</button>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- المرحلة المتوسطة -->
+      <div class="stage-box" data-stage="المرحلة المتوسطة">
+        <button class="stage-btn" type="button">المرحلة المتوسطة</button>
+        <div class="stage-menu">
+          <details>
+            <summary>أول متوسط</summary>
+            <div class="class-list">
+              <button type="button" class="class-btn" data-grade="أول متوسط" data-class="أ" onclick="window.location.href='grade4A.html'">أول متوسط أ</button>
+              <button type="button" class="class-btn" data-grade="أول متوسط" data-class="ب" onclick="window.location.href='grade4A.html'">أول متوسط ب</button>
+              <button type="button" class="class-btn" data-grade="أول متوسط" data-class="ج" onclick="window.location.href='grade4A.html'">أول متوسط ج</button>
+              <button type="button" class="class-btn" data-grade="أول متوسط" data-class="د" onclick="window.location.href='grade4A.html'">أول متوسط د</button>
+            </div>
+          </details>
+          <details>
+            <summary>ثاني متوسط</summary>
+            <div class="class-list">
+              <button type="button" class="class-btn" data-grade="ثاني متوسط" data-class="أ" onclick="window.location.href='grade4A.html'">ثاني متوسط أ</button>
+              <button type="button" class="class-btn" data-grade="ثاني متوسط" data-class="ب" onclick="window.location.href='grade4A.html'">ثاني متوسط ب</button>
+              <button type="button" class="class-btn" data-grade="ثاني متوسط" data-class="ج" onclick="window.location.href='grade4A.html'">ثاني متوسط ج</button>
+              <button type="button" class="class-btn" data-grade="ثاني متوسط" data-class="د" onclick="window.location.href='grade4A.html'">ثاني متوسط د</button>
+            </div>
+          </details>
+          <details>
+            <summary>ثالث متوسط</summary>
+            <div class="class-list">
+              <button type="button" class="class-btn" data-grade="ثالث متوسط" data-class="أ" onclick="window.location.href='grade4A.html'">ثالث متوسط أ</button>
+              <button type="button" class="class-btn" data-grade="ثالث متوسط" data-class="ب" onclick="window.location.href='grade4A.html'">ثالث متوسط ب</button>
+              <button type="button" class="class-btn" data-grade="ثالث متوسط" data-class="ج" onclick="window.location.href='grade4A.html'">ثالث متوسط ج</button>
+              <button type="button" class="class-btn" data-grade="ثالث متوسط" data-class="د" onclick="window.location.href='grade4A.html'">ثالث متوسط د</button>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- المرحلة الثانوية -->
+      <div class="stage-box" data-stage="المرحلة الثانوية">
+        <button class="stage-btn" type="button">المرحلة الثانوية</button>
+        <div class="stage-menu">
+          <details>
+            <summary>أول ثانوي</summary>
+            <div class="class-list">
+              <button type="button" class="class-btn" data-grade="أول ثانوي" data-class="أ" onclick="window.location.href='grade4A.html'">أول ثانوي أ</button>
+              <button type="button" class="class-btn" data-grade="أول ثانوي" data-class="ب" onclick="window.location.href='grade4A.html'">أول ثانوي ب</button>
+              <button type="button" class="class-btn" data-grade="أول ثانوي" data-class="ج" onclick="window.location.href='grade4A.html'">أول ثانوي ج</button>
+              <button type="button" class="class-btn" data-grade="أول ثانوي" data-class="د" onclick="window.location.href='grade4A.html'">أول ثانوي د</button>
+            </div>
+          </details>
+          <details>
+            <summary>ثاني ثانوي</summary>
+            <div class="class-list">
+              <button type="button" class="class-btn" data-grade="ثاني ثانوي" data-class="أ" onclick="window.location.href='grade4A.html'">ثاني ثانوي أ</button>
+              <button type="button" class="class-btn" data-grade="ثاني ثانوي" data-class="ب" onclick="window.location.href='grade4A.html'">ثاني ثانوي ب</button>
+              <button type="button" class="class-btn" data-grade="ثاني ثانوي" data-class="ج" onclick="window.location.href='grade4A.html'">ثاني ثانوي ج</button>
+              <button type="button" class="class-btn" data-grade="ثاني ثانوي" data-class="د" onclick="window.location.href='grade4A.html'">ثاني ثانوي د</button>
+            </div>
+          </details>
+          <details>
+            <summary>ثالث ثانوي</summary>
+            <div class="class-list">
+              <button type="button" class="class-btn" data-grade="ثالث ثانوي" data-class="أ" onclick="window.location.href='grade4A.html'">ثالث ثانوي أ</button>
+              <button type="button" class="class-btn" data-grade="ثالث ثانوي" data-class="ب" onclick="window.location.href='grade4A.html'">ثالث ثانوي ب</button>
+              <button type="button" class="class-btn" data-grade="ثالث ثانوي" data-class="ج" onclick="window.location.href='grade4A.html'">ثالث ثانوي ج</button>
+              <button type="button" class="class-btn" data-grade="ثالث ثانوي" data-class="د" onclick="window.location.href='grade4A.html'">ثالث ثانوي د</button>
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>اسم المعلم</th>
+          <th>التاريخ</th>
+          <th>الحصة</th>
+          <th>الصف</th>
+          <th>المادة</th>
+          <th>موضوع الدرس</th>
+          <th>أهداف التعلم</th>
+          <th>الواجبات المنزلية والمهام</th>
+          <th>الملاحظات</th>
+        </tr>
+      </thead>
+      <tbody id="tbody">
+        <!-- يتم ملء الصفوف من الجافاسكربت -->
+      </tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
